@@ -36,7 +36,7 @@
 | column name | data type | details |
 | ------- | --- | --- |
 | id | integer | not null, primary key |
-| order_number | integer | not null |
+| order_number | string | not null |
 | total | float | not null |
 | full_name | string(40) | not null |
 | address | string(100) | not null |
