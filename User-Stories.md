@@ -1,24 +1,30 @@
 # Users
-* A new user can sign up for an account
-* A logged in user can view and update their account information
+* C: A new user can sign up for an account
+* R: A logged in user can view their account information
+* U: A logged in user can update their account information
 
 # Product Listings
-* A logged in/out user can view all products and their details/reviews
+* R: A logged in/out user can view all products and their respective details/reviews
 
 # Orders
-* A logged in user can checkout and place an order
-* A logged in user can view all orders in order history
-* A logged in user can update their information when placing an order
-* A logged in user can cancel an order
+* C: A logged in user can checkout and place an order
+* R: A logged in user can view all orders in order history
+* U: A logged in user can update their information when placing an order
+* D: A logged in user can cancel an order
 
 # Reviews
-* A logged in user can leave a review on a purchased product
-* A logged in user can view all (other's) reviews on a product page, and their own reviews on purchased products in their account page
-* A logged in user can update their reviews
-* A logged in user can delete their reviews
+* C: A logged in user can leave a review on a purchased product
+* R: A logged in user can view all (other's) reviews on a product page, and their own reviews on purchased products in their account page
+* U: A logged in user can update their reviews
+* D: A logged in user can delete their reviews
 
 # Categories
-* A logged in/out user can view product listings by category
+* R: A logged in/out user can view product listings by category
 
 # Search
-* A logged in/out user can search for products by keywords and show matching results
+* R: A logged in/out user can search for products by keywords and show matching results
+
+# Favorites
+* C: A logged in user can favorite a product
+* R: A logged in user can view all favorited products on a favorites page
+* D: A logged in user can unfavorite a product
