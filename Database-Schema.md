@@ -1,4 +1,4 @@
-![beautsy_db](https://user-images.githubusercontent.com/90019010/177589427-74b83049-2b15-49fc-a22c-52b990dff68e.png)
+![full_beautsy_db](https://user-images.githubusercontent.com/90019010/177606844-7afe13fb-d08c-483c-8416-bb3aa9303a2e.png)
 
 ### `users`
 
@@ -20,7 +20,6 @@
 | imageUrl | string(255) | not null |
 | description | text | not null |
 | price | float| not null |
-| quantity | integer | not null |
 | category_id | integer | not null, fk |
 
 * `category_id` references `categories` table
@@ -36,7 +35,7 @@
 | ------- | --- | --- |
 | id | integer | not null, primary key |
 | order_number | integer | not null |
-| quantity | integer | not null |
+| total | float | not null |
 | full_name | string(40) | not null |
 | address | string(100) | not null |
 | user_id | integer | not null, fk |
@@ -46,16 +45,16 @@
 * `user_id` references `users` table
 * `product_id` references `products` table
 
-### `shopping_cart`
+### `order_items`
 
 | column name | data type | details |
 | ------- | --- | --- |
 | id | integer | not null, primary key |
 | quantity | integer | not null |
-| user_id | integer | not null, fk |
+| order_id | integer | not null, fk |
 | product_id | integer | not null, fk |
 
-* `user_id` references `users` table
+* `order_id` references `orders` table
 * `product_id` references `products` table
 
 ### `reviews`
