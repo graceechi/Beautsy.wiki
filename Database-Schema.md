@@ -1,6 +1,6 @@
 ![full_beautsy_db](https://user-images.githubusercontent.com/90019010/177608411-4788773d-eaf6-48b5-be3e-2894b3cc1f9f.png)
 
-![minimal_beautsy_db](https://user-images.githubusercontent.com/90019010/177608649-2d441891-e8f9-4f49-b271-ef6833a355c1.png)
+![minimal_beautsy_db](https://user-images.githubusercontent.com/90019010/177608827-abb5de47-8653-42b5-9d14-c333b7561d23.png)
 
 ### `users`
 
