@@ -19,7 +19,7 @@
 | ------- | --- | --- |
 | id | integer | not null, primary key |
 | name | string(255) | not null |
-| imageUrl | string(255) | not null |
+| image_url | string(255) | not null |
 | description | text | not null |
 | price | float| not null |
 | category_id | integer | not null, fk |
