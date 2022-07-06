@@ -18,13 +18,13 @@
 * U: A logged in user can update their reviews
 * D: A logged in user can delete their reviews
 
-# Categories
+# Categories (Bonus)
 * R: A logged in/out user can view product listings by category
 
-# Search
+# Search (Bonus)
 * R: A logged in/out user can search for products by keywords and show matching results
 
-# Favorites
+# Favorites (Bonus)
 * C: A logged in user can favorite a product
 * R: A logged in user can view all favorited products on a favorites page
 * D: A logged in user can unfavorite a product
