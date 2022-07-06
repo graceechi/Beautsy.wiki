@@ -1,4 +1,4 @@
-![full_beautsy_db](https://user-images.githubusercontent.com/90019010/177606844-7afe13fb-d08c-483c-8416-bb3aa9303a2e.png)
+![full_beautsy_db](https://user-images.githubusercontent.com/90019010/177607303-c1cb831a-5ca4-4bee-b1a5-3e347dd7bbf3.png)
 
 ### `users`
 
