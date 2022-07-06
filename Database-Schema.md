@@ -1,4 +1,4 @@
-![full_beautsy_db](https://user-images.githubusercontent.com/90019010/177607303-c1cb831a-5ca4-4bee-b1a5-3e347dd7bbf3.png)
+![full_beautsy_db](https://user-images.githubusercontent.com/90019010/177608411-4788773d-eaf6-48b5-be3e-2894b3cc1f9f.png)
 
 ### `users`
 
@@ -39,11 +39,9 @@
 | full_name | string(40) | not null |
 | address | string(100) | not null |
 | user_id | integer | not null, fk |
-| product_id | integer | not null, fk |
 | created_at | datetime | not null |
 
 * `user_id` references `users` table
-* `product_id` references `products` table
 
 ### `order_items`
 
