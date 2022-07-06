@@ -1,4 +1,3 @@
-# Frontend Routes
 ### Home Page/Product Listings
 * `/`
 ### Single Product Page
@@ -15,5 +14,3 @@
 * `/orders`
 ### User's Favorites Page
 * `/favorites`
-
-# API Routes
