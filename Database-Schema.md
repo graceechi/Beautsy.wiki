@@ -8,9 +8,9 @@
 | ------- | --- | --- |
 | id | integer | not null, primary key |
 | full_name | string(40) | not null |
-| username | string(20) | not null, unique |
-| email | string(40) | not null, unique |
-| hashedPassword | string | not null, BINARY |
+| username | string(40) | not null, unique |
+| email | string(255) | not null, unique |
+| hashed_password | string(255) | not null, BINARY |
 | address | string(100) | not null |
 
 ### `products`
